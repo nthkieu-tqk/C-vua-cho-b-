@@ -5,6 +5,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/C-vua-cho-b/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
